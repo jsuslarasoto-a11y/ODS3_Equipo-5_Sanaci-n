@@ -1,7 +1,0 @@
-{
-  "base_de_datos": "memoria.db",
-  "gmail": {
-    "usuario": "PEGA AQUI EL CORREO DE GMAIL DEL PROYECTO",
-    "contrasena_app": "PEGA AQUI LA CONTRASEÑA DE APLICACION DE 16 LETRAS"
-  }
-}
