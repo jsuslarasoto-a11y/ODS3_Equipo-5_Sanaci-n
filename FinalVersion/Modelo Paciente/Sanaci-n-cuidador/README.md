@@ -1,1 +1,0 @@
-# Sanaci-n-cuidador
