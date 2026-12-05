@@ -1,0 +1,29 @@
+# Configuración para compilar la app del paciente con `flet build`.
+# Usa:  python movil/construir.py paciente apk
+
+[project]
+name = "memoria-paciente"
+version = "1.0.0"
+description = "Memoria: app para la persona con Alzheimer"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "flet-geolocator==1.1.2",
+    "requests",
+    "qrcode",
+    "pillow",
+]
+
+[tool.flet]
+org = "mx.memoria"
+product = "Memoria"
+company = "Memoria"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.ACCESS_FINE_LOCATION" = true
+"android.permission.ACCESS_COARSE_LOCATION" = true
+"android.permission.VIBRATE" = true
+
+[tool.flet.ios.info]
+NSLocationWhenInUseUsageDescription = "Memoria usa tu ubicación para que tu familia sepa dónde estás."

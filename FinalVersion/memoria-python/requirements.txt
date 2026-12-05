@@ -1,0 +1,19 @@
+# Instalar con:  python -m pip install -r requirements.txt
+
+# Servidor (servidor/): la base de datos en Python
+flask==3.1.3
+
+# Núcleo (memoria/)
+requests==2.34.2
+qrcode==8.2
+pillow==13.0.0
+
+# Versión de computadora (escritorio/); reportlab arma el reporte semanal en PDF
+tkintermapview==1.32
+pyttsx3==2.99
+reportlab==5.1.0
+
+# Versión de celular (movil/)
+flet[all]==1.1.2
+flet-map==1.1.2
+flet-geolocator==1.1.2

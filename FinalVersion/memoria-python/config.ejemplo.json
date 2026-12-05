@@ -1,0 +1,9 @@
+{
+  "servidor": {
+    "url": "https://TU_USUARIO.pythonanywhere.com"
+  },
+  "privacidad": {
+    "responsable": "Nombre de la persona o del equipo responsable de los datos",
+    "correo": "correo de contacto para dudas de privacidad"
+  }
+}
